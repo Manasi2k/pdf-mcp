@@ -1,0 +1,4 @@
+mcp
+pdfplumber
+pymupdf
+fastmcp
