@@ -8,5 +8,6 @@ dependencies = [
     "fastmcp>=2.14.1",
     "mcp>=2.1.0",
     "pdfplumber>=0.11.10",
+    "pydantic-settings>=2.15.0",
     "pymupdf>=1.28.2",
 ]
