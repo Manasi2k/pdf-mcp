@@ -20,7 +20,8 @@ import fitz  # PyMuPDF
 
 mcp = FastMCP("pdf-analyzer")
 
-PDF_DIR = os.environ.get("PDF_DIR", r"C:\Users\prati\Desktop\PDF_MCP\all_pdfs")
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+PDF_DIR = os.environ.get("PDF_DIR", os.path.join(BASE_DIR, "all_pdfs"))
 
 
 @mcp.tool()
